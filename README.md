@@ -2,7 +2,7 @@
 # CSE427
 
 Duy Huynh 520644 joshhn
-Mijung Jung 
+Mijung Jung 509822 mijung2024
 
 Project Architecture
 [User]
