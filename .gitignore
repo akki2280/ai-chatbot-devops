@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and debugging
+*.log
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Temp file storage for uploads
+temp_files/
+sample_data/
+
+# Haystack-related cached files
+haystack_cache/
+faiss_index/
+
+# Docker
+*.pid
+*.tar
+*.bak
+docker-compose.override.yml
+
+# VSCode and other editor configs
+.vscode/
+.idea/
+*.swp
+
+# Python dependency files
+pip-log.txt
+
+# Generated files (optional)
+*.db
+*.sqlite
+*.pickle
+*.hdf5
+*.pkl
+
+# System-wide cache
+.cache/
+.mypy_cache/
+.pytest_cache/
+pytestdebug.log

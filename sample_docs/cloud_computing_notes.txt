@@ -1,0 +1,17 @@
+Cloud computing is the delivery of computing services—including servers, storage, databases, networking, software, and more—over the Internet (“the cloud”) to offer faster innovation, flexible resources, and economies of scale.
+
+There are three main service models in cloud computing: Infrastructure as a Service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS).
+
+IaaS provides virtualized computing resources over the internet. Users can rent servers and storage on demand, typically paying only for what they use. Examples include Amazon EC2 and Google Compute Engine.
+
+PaaS offers a platform allowing customers to develop, run, and manage applications without the complexity of building and maintaining infrastructure. Examples include Heroku, Google App Engine, and AWS Elastic Beanstalk.
+
+SaaS delivers software applications over the internet, on a subscription basis. Users don’t manage the underlying infrastructure or platform. Examples include Google Workspace, Salesforce, and Dropbox.
+
+Cloud computing can be deployed in different models: public cloud, private cloud, hybrid cloud, and multi-cloud. A public cloud is managed by third-party providers and shared across organizations. A private cloud is dedicated to a single organization. A hybrid cloud combines both public and private clouds. Multi-cloud uses multiple public clouds from different providers.
+
+Benefits of cloud computing include cost-efficiency, scalability, disaster recovery, global accessibility, and automatic software updates.
+
+Challenges of cloud computing include data security, compliance, vendor lock-in, and downtime risks.
+
+Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction. AI has been around since the 1950s but has seen a resurgence in the 21st century due to increased computing power and the availability of large datasets. Modern AI applications include natural language processing, image recognition, robotics, and more.
