@@ -4,6 +4,12 @@
 Duy Huynh 520644 joshhn
 Mijung Jung 509822 mijung2024
 
+helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+helm repo update
+
+helm install monitoring prometheus-community/kube-prometheus-stack
+
+
 Project Architecture
 [User]
    |
