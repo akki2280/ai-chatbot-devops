@@ -9,15 +9,6 @@ Duy Huynh 520644 joshhn
 Mijung Jung 509822 mijung2024
 
 ---
-## Project Architecture
-[User]
-   |
-[Frontend (optional)] → [FastAPI Server]
-                          |
-                 [Haystack Pipeline]
-                  /             \
-      [Document Store]     [Retriever + Reader (LLM)]
-
 ## 🧰 Prerequisites
 
 Install the following tools:
