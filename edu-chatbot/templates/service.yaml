@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "edu-chatbot.fullname" . }}
+  labels:
+    app: {{ include "edu-chatbot.name" . }}
+spec:
+  type: {{ .Values.service.type }}
+  selector:
+    app: {{ include "edu-chatbot.name" . }}
+  ports:
+    - protocol: TCP
+      port: {{ .Values.service.port }}
+      targetPort: {{ .Values.service.targetPort }}

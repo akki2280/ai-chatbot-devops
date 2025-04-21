@@ -2,3 +2,4 @@ fastapi
 uvicorn
 farm-haystack[preprocessing,inference]
 python-multipart
+prometheus-fastapi-instrumentator
