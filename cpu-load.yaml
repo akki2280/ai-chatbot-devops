@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cpu-burn
+spec:
+  containers:
+    - name: cpu-burn
+      image: busybox
+      command: ["/bin/sh"]
+      args: ["-c", "while true; do :; done"]
